@@ -55,7 +55,7 @@
   header-connections-show-icons: false,
   header-connections-display-urls-instead-of-usernames: true,
   header-connections-separator: "|",
-  header-connections-space-between-connections: 0.5cm,
+  header-connections-space-between-connections: 0.4cm,
   section-titles-type: "with_full_line",
   section-titles-line-thickness: 0.5pt,
   section-titles-space-above: 0.5cm,
@@ -63,7 +63,7 @@
   sections-allow-page-break: true,
   sections-space-between-text-based-entries: 0.15cm,
   sections-space-between-regular-entries: 0.42cm,
-  entries-date-and-location-width: 4.15cm,
+  entries-date-and-location-width: 4.5cm,
   entries-side-space: 0cm,
   entries-space-between-columns: 0.1cm,
   entries-allow-page-break: false,
@@ -91,6 +91,8 @@
   [nfrmtk.aka.fkfka\@gmail.com],
   [#link("https://t.me/f4koffka", icon: false, if-underline: false, if-color: false)[t.me/f4koffka]],
   [#link("https://github.com/nfrmtk", icon: false, if-underline: false, if-color: false)[github.com\/nfrmtk]],
+  [#link("tel:+79163006456", icon: false, if-underline: false, if-color: false)[+7 916 300-64-56]],
+  [19.01.2002],
 )
 
 
@@ -132,8 +134,33 @@
 
 #regular-entry(
   [
+    #strong[Database SWE], GaussDB, Huawei -- Moscow
+
+  ],
+  [
+    October 2026 – Present
+  ],
+  main-column-second-row: [
+    - Found and fixed a correctness bug where some SQL queries returned incorrect results
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[C++ Seminar Instructor], HSE University -- Moscow
+  ],
+  [
+    September 2026 – October 2026
+  ],
+  main-column-second-row: [
+    - Taught seminars for the advanced track of the Applied Mathematics and Informatics program
+  ],
+)
+
+#regular-entry(
+  [
     #strong[Database SWE], YDB, Yandex -- Moscow
-    
+
   ],
   [
     December 2025 – August 2026
@@ -148,11 +175,11 @@
 #regular-entry(
   [
     #strong[Database SWE Intern], YDB, Yandex -- Moscow
-    
+
   ],
   [
     August 2025 – November 2025
-    
+
   ],
   main-column-second-row: [
     - Implemented a new hash join operator:
@@ -169,5 +196,5 @@
 
 All my contributions to YDB are available in the YDB repository #link("https://github.com/ydb-platform/ydb/pulls/nfrmtk")[here].
 
-I also enjoy contributing to large open-source C++ projects, e.g. #link("https://github.com/apache/arrow/pull/50270")[Apache Arrow] and #link("https://github.com/llvm/llvm-project/pull/105647")[LLVM/Clang].
+Upstream C++ contributions: #link("https://github.com/apache/arrow/pull/50270")[Apache Arrow] — sort_indices correctness fix for temporal types; #link("https://github.com/llvm/llvm-project/pull/105647")[LLVM/Clang] — diagnostics fix for const-reference lambda capture (2024).
 
