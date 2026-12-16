@@ -1,7 +1,7 @@
 *
 !main.typ
 !.gitignore
-!LykovIvanCV.pdf
+!cv.pdf
 !.githooks/
 !.githooks/pre-commit
 !index.html

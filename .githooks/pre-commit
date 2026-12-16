@@ -1,6 +1,6 @@
 #!/bin/sh
 # pre-commit: пересобрать резюме из main.typ
-# Компилирует main.typ -> LykovIvanCV.pdf и добавляет PDF в коммит.
+# Компилирует main.typ -> cv.pdf и добавляет PDF в коммит.
 set -e
 
 ROOT="$(git rev-parse --show-toplevel)"
@@ -16,10 +16,10 @@ if ! command -v typst >/dev/null 2>&1; then
   exit 1
 fi
 
-echo "pre-commit: typst compile main.typ LykovIvanCV.pdf"
-if ! typst compile main.typ LykovIvanCV.pdf; then
+echo "pre-commit: typst compile main.typ cv.pdf"
+if ! typst compile main.typ cv.pdf; then
   echo "pre-commit: ошибка компиляции main.typ, коммит остановлен" >&2
   exit 1
 fi
 
-git add LykovIvanCV.pdf
+git add cv.pdf
