@@ -1,7 +1,7 @@
 *
 !main.typ
 !.gitignore
-!cv.pdf
+!file.pdf
 !.githooks/
 !.githooks/pre-commit
 !index.html
